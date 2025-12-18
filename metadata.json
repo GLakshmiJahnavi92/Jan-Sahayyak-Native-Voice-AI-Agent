@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Jan Sahayyak: Native Voice AI Agent",
+  "description": "An agentic, voice-first AI assistant for Indian citizens to discover and apply for government welfare schemes in native languages (Hindi).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
